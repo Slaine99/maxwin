@@ -1,0 +1,6 @@
+export default {
+	HOME: 'HOME',
+	MAX_WIN: 'MAX WIN',
+	GOD_MODE: 'GOD MODE',
+	SYSTEM_OVERRIDE: 'SYSTEM OVERRIDE',
+};

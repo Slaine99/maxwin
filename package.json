@@ -1,0 +1,29 @@
+{
+	"name": "maxwin-workspace",
+	"version": "0.0.1",
+	"private": true,
+	"license": "MIT",
+	"type": "module",
+	"scripts": {
+		"dev": "pnpm --filter maxwin dev",
+		"build": "pnpm --filter maxwin build",
+		"preview": "pnpm --filter maxwin preview",
+		"lint": "pnpm --filter maxwin lint",
+		"format": "pnpm --filter maxwin format",
+		"storybook": "pnpm --filter maxwin storybook",
+		"build:pixi-svelte": "pnpm --filter pixi-svelte build"
+	},
+	"engines": {
+		"node": ">=22.16.0"
+	},
+	"packageManager": "pnpm@10.5.0",
+	"pnpm": {
+		"onlyBuiltDependencies": ["esbuild", "svelte-preprocess"]
+	},
+	"devDependencies": {
+		"eslint": "9.21.0",
+		"eslint-config-custom": "workspace:*",
+		"prettier": "3.5.2",
+		"prettier-plugin-svelte": "3.3.3"
+	}
+}
